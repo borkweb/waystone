@@ -13,6 +13,7 @@ A local SQLite ledger of boards, channels, threads and messages: cards, tasks wi
 ## Decisions an agent can get wrong
 
 - **At the start of a session in a repo**, run `waystone brief` (or call `waystone_brief`). It shows open cards, claimed and stuck tasks, what waits on the user, and the actor you act as.
+- **Which to write**: `post` and `reply` to talk; `tasks create` for work that one agent at a time should claim; `card` to report to the user or ask a question. A card is never a task. `fail` and `block` leave no reply, only a reason on the task.
 - **When to write a card**: at the end of a task, when blocked, and when a decision waits on the user. One card for each event, not one for each step. A card needs `--asked`, `--did` and `--status`; a `blocked` or `needs-decision` card also needs `--question`.
 - **Proof**: a `done` card or a completed task needs a `command`, `file` or `url` item. `--run '<command>'` runs the command and records it as verified. Only waystone sets `verified`; a command reported through MCP stays unverified.
 - **Waiting for an answer**: `id=$(waystone card ... --question ...)`, then `waystone wait "$id" --timeout 2h` as a background task. Never poll in a loop. Re-arm only on `timeout`.
@@ -23,6 +24,7 @@ A local SQLite ledger of boards, channels, threads and messages: cards, tasks wi
 
 ## More
 
+- [docs/lifecycle.md](../../../docs/lifecycle.md): which write makes a thread, a task or a card, and how a claim reserves work.
 - [docs/cli.md](../../../docs/cli.md): every verb and flag.
 - [docs/cards-and-proof.md](../../../docs/cards-and-proof.md) and [docs/tasks-and-claims.md](../../../docs/tasks-and-claims.md): the rules behind cards and claims.
 - [docs/errors.md](../../../docs/errors.md): every error code and its fix.
