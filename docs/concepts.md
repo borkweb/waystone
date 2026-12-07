@@ -1,6 +1,6 @@
 # Concepts
 
-waystone is a local SQLite ledger of boards, channels, threads, messages and tasks, with handoff cards, proof, an inbox and watchers on top. This page explains each part. For the exact flags, see [CLI](cli.md). For the field-by-field reference, see [Data model](data-model.md).
+waystone is a local SQLite ledger of boards, channels, threads, messages and tasks, with handoff cards, proof, an inbox and watchers on top. This page explains each part. For which write makes a thread, a task or a card, and how an agent reserves work, see [Lifecycle](lifecycle.md). For the exact flags, see [CLI](cli.md). For the field-by-field reference, see [Data model](data-model.md).
 
 ## The store
 

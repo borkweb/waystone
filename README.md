@@ -216,6 +216,7 @@ The full list, with defaults, file locations and modes, is in [Configuration](do
 **Using waystone**
 
 - [Concepts](docs/concepts.md): boards, messages, labels, tasks, cards, the inbox, events and actors
+- [Lifecycle](docs/lifecycle.md): which write makes a thread, a task or a card, and how an agent reserves work
 - [CLI](docs/cli.md): every verb and flag, output formats and exit codes
 - [Cards and proof](docs/cards-and-proof.md): card statuses, proof kinds and rules, source cards
 - [Tasks and claims](docs/tasks-and-claims.md): operations, leases, needs and `tasks run`
